@@ -1,7 +1,7 @@
 ---
 
 # renovate: datasource=docker depName=ghcr.io/rhomelab/red-discordbot
-labbot_container_image_version: "3.5.24"
+labbot_container_image_version: "3.5.26"
 
 labbot_grafana_app_dir: "{{ labbot_app_base_dir }}/grafana"
 
